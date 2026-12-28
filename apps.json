@@ -2,14 +2,14 @@
   "version": 1,
   "apps": [
     {
-      "name": "Balloon Smasher",
+      "name": "Tag Shag",
       "tagline": "",
-      "appStoreId": "6756348947",
-      "bundleId": "com.tl.balloonSmasher",
-      "icon": "icons/49c2699dc6d7041f.png",
+      "appStoreId": "6754459969",
+      "bundleId": "com.larkmoorinteractive.tagshag",
+      "icon": "icons/1e480394d5a57aca.png",
       "ad": false,
       "isNew": true,
-      "video": "videos/b23ed7f9d3fbe154.mp4",
+      "video": "videos/f8b57b7893d9c49d.mp4",
       "videoAspect": 1
     },
     {
@@ -23,14 +23,14 @@
       "videoAspect": 1
     },
     {
-      "name": "Tag Shag",
+      "name": "Balloon Smasher",
       "tagline": "",
-      "appStoreId": "6754459969",
-      "bundleId": "com.larkmoorinteractive.tagshag",
-      "icon": "icons/1e480394d5a57aca.png",
+      "appStoreId": "6756348947",
+      "bundleId": "com.tl.balloonSmasher",
+      "icon": "icons/49c2699dc6d7041f.png",
       "ad": false,
       "isNew": true,
-      "video": "videos/f8b57b7893d9c49d.mp4",
+      "video": "videos/b23ed7f9d3fbe154.mp4",
       "videoAspect": 1
     }
   ]
