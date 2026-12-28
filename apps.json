@@ -2,21 +2,21 @@
   "version": 1,
   "apps": [
     {
-      "name": "Blendlings",
-      "tagline": "",
-      "appStoreId": "6475757306",
-      "icon": "icons/a621ffb0b249df9d.png",
-      "ad": false,
-      "video": "videos/e95447e5f219031c.mp4",
-      "videoAspect": 1
-    },
-    {
       "name": "Balloon Smasher",
       "tagline": "",
       "appStoreId": "6756348947",
       "icon": "icons/49c2699dc6d7041f.png",
       "ad": false,
       "video": "videos/b23ed7f9d3fbe154.mp4",
+      "videoAspect": 1
+    },
+    {
+      "name": "Blendlings",
+      "tagline": "",
+      "appStoreId": "6475757306",
+      "icon": "icons/a621ffb0b249df9d.png",
+      "ad": false,
+      "video": "videos/e95447e5f219031c.mp4",
       "videoAspect": 1
     }
   ]
