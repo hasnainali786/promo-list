@@ -2,18 +2,13 @@
   "version": 1,
   "apps": [
     {
-      "name": "disney",
+      "name": "Blendlings",
       "tagline": "",
       "appStoreId": "6475757306",
       "icon": "icons/01c8a8b983a61906.png",
-      "ad": false
-    },
-    {
-      "name": "Minecraft",
-      "tagline": "",
-      "appStoreId": "479516143",
-      "icon": "icons/574b8e2cbe656c24.png",
-      "ad": false
+      "ad": false,
+      "video": "videos/e95447e5f219031c.mp4",
+      "videoAspect": 1
     }
   ]
 }
