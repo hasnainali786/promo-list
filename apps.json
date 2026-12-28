@@ -21,6 +21,17 @@
       "ad": false,
       "video": "videos/e95447e5f219031c.mp4",
       "videoAspect": 1
+    },
+    {
+      "name": "Tag Shag",
+      "tagline": "",
+      "appStoreId": "6754459969",
+      "bundleId": "com.larkmoorinteractive.tagshag",
+      "icon": "icons/1e480394d5a57aca.png",
+      "ad": false,
+      "isNew": true,
+      "video": "videos/f8b57b7893d9c49d.mp4",
+      "videoAspect": 1
     }
   ]
 }
